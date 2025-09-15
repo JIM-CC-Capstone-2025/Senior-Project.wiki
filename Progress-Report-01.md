@@ -240,7 +240,14 @@ This premium-tier approach maximizes infrastructure capabilities through multi-n
 - During this period, we are letting infrastructure run
 - The point of this period to let our SOC collect data
 - We want our infrastructure to being poked and prodded at
+- We will periodically (likely weekly) export data to private servers.
 - This period is the most important, as we will use the data collected for our presentation
+
+**Data Analysis**
+- We will analyze the data exported each week.
+- We are looking for data indicating intrusions, files being imported and exported, and and persistence mechanisms.
+- Using this data, we will compile our report(s).
+
 
 ## 11/28-12/8
 **Capstone Presentation**
