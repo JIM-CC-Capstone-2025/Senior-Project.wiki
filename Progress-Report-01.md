@@ -51,32 +51,18 @@ This minimal-cost approach prioritizes leveraging existing infrastructure and fr
 - **No Built-in Monitoring:** Lack of cost and storage monitoring services
 - **Manual Oversight Required:** Need for custom monitoring solutions
 
-## Risk Mitigation Strategies
-
-1. **Backup Planning:** Ensure critical components have fallback options
-2. **Performance Monitoring:** Regular testing to identify bottlenecks early
-3. **Security Hardening:** Implement proper network segmentation and access controls
-4. **Documentation:** Thorough setup documentation for troubleshooting
-5. **Custom Monitoring:** Implement lightweight monitoring solutions for cost tracking
-
-## Value Proposition
-
-This budget maximizes educational outcomes while minimizing financial investment. The hybrid approach provides valuable experience with both local virtualization and cloud services, demonstrating resourcefulness and technical adaptability.
-
-## Recommendation
-
-**Ideal for capstone projects that:**
-- Prioritize learning over operational polish
-- Demonstrate technical problem-solving skills
-- Require minimal ongoing operational costs
-- Focus on proof-of-concept rather than production readiness
-
-This budget is **suitable for students with strong technic
-
 
 ***
 
 # Mid-Range Budget Analysis
+
+| VM Name  | RAM (GB) | Storage (GB) | AWS Services Needed | Price/Month | Notes                                                     |
+|----------|----------|--------------|---------------------|-------------|-----------------------------------------------------------|
+| fw-jim   | n/a      | n/a          |                 n/a |       $0.00 | Being replaced through Amazon's networking functionality. |
+| db-jim   |        2 |           32 |                 EC2 |      $14.82 |                                                           |
+| soc-jim  |        8 |           40 |                 EC2 |      $39.99 |                                                           |
+| jump-jim |        2 |           32 |                 EC2 |      $14.82 |                                                           |
+| web-jim  |        2 |           32 |                 EC2 |      $14.82 |                                                           |
 
 ## Project Overview
 **Duration:** 8 weeks  
@@ -114,32 +100,17 @@ This mid-tier approach consolidates all infrastructure within AWS, providing cen
 - **Shared Account Constraints:** Still operating within shared AWS account limitations
 - **Resource Competition:** Potential conflicts with other users on shared infrastructure
 
-## Risk Mitigation Strategies
-
-1. **Proactive Monitoring:** Leverage included cost monitoring to track spending daily
-2. **Storage Optimization:** Use storage monitoring to identify and eliminate waste
-3. **Regular SOC Exports:** Scheduled data exports to prevent storage cost accumulation
-4. **Budget Alerts:** Configure AWS billing alerts at 75% and 90% thresholds
-
-## Value Proposition
-
-This budget represents a **balanced approach** between cost control and operational simplicity. The consolidated AWS infrastructure reduces complexity while providing professional-grade monitoring and management capabilities essential for a production-ready capstone demonstration.
-
-**ROI Justification:** The additional $139.26 investment provides operational reliability, professional tooling experience, and eliminates infrastructure management overhead, allowing focus on core project objectives.
-
-## Recommendation
-
-**Recommended for capstone projects requiring:**
-- Consistent uptime and performance
-- Professional presentation to stakeholders  
-- Experience with enterprise cloud operations
-- Simplified deployment and maintenance workflows
-
-This budget tier strikes an optimal balance between educational value and fiscal responsibility.
-
 ***
 
-# Mid-High Range Budget Analysis - Capstone Project
+# Mid-High Range Budget Analysis
+
+| VM Name  | RAM (GB) | Storage (GB) | AWS Services Needed | Price/Month | Notes                                                    |
+|----------|----------|--------------|---------------------|-------------|----------------------------------------------------------|
+| fw-jim   |      n/a |          n/a |                 n/a |          $0 | Being replaced through Amazon's networking functionality |
+| db-jim   |        2 |           32 | EC2                 |      $14.82 |                                                          |
+| soc-jim  |        8 |           80 | EC2                 |      $43.19 |                                                          |
+| jump-jim |        4 |           32 | EC2                 |      $27.09 |                                                          |
+| web-jim  |        4 |           32 | EC2                 |      $27.09 |                                                          |
 
 ## Project Overview
 **Duration:** 8 weeks  
@@ -180,19 +151,59 @@ This premium approach consolidates entire infrastructure within AWS while provid
 - **Shared Account Limitations:** Still constrained by shared AWS account policies
 - **Cost Escalation Potential:** Risk of expenses exceeding projections without careful governance
 
-## Risk Mitigation Strategies
-
-1. **Enhanced Monitoring:** Leverage comprehensive storage monitoring for proactive management
-2. **Resource Right-sizing:** Regular assessment to ensure optimal resource allocation
-3. **Cost Controls:** Implement strict budget alerts at multiple thresholds
-4. **Performance Baselines:** Establish metrics to justify enhanced resource investment
-5. **Backup Strategies:** Ensure critical data protection within AWS ecosystem
-
-## Value Proposition
-
-This budget represents a **premium investment in operational excellence** and performance reliability. The enhanced resources eliminate common bottlenecks while comprehensive monitoring provides visibility into system behavior and cost optimization opportunities.
-
-**Performance Guarantee:** The additional resource allocation ensures consistent performance during critical demonstrations and reduces risk of system-related project delays.
-
 
 ***
+
+# High-End Budget Analysis
+
+| VM Name  | RAM (GB) | Storage (GB) | AWS Services Needed | Price/Month | Notes                                               |
+|----------|----------|--------------|---------------------|-------------|-----------------------------------------------------|
+| fw-jim   |      n/a |          n/a |                 n/a |          $0 | Replaced through Amazon's networking functionality. |
+| db-jim   |        4 |           32 | EC2                 |      $27.09 |                                                     |
+| soc-jim  |       16 |          100 | EC2                 |         $69 |                                                     |
+| jump-jim |        8 |           32 | EC2                 |      $39.35 |                                                     |
+| web-jim  |        8 |           32 | EC2                 |      $39.35 |                                                     |
+
+## Project Overview
+**Duration:** 8 weeks  
+**Total Budget:** $349.48 ($174.74/month)  
+**Infrastructure:** Full AWS Deployment with Premium Resources  
+**Global Services:** Cost monitoring, Storage monitoring for SOC ($10.00/month)
+
+## Budget Strategy
+This premium-tier approach maximizes infrastructure capabilities through multi-node architecture and comprehensive monitoring. Designed for enterprise-grade performance with advanced logging capabilities and minimal operational constraints.
+
+## Strengths of This Budget
+
+### Advanced Architecture
+- **Multi-node SoC Server:** Distributed architecture providing enhanced reliability and performance
+- **Enterprise-grade Logging:** Stronger logging and analysis capabilities through distributed infrastructure
+- **Localized VM Management:** All resources within single accessible AWS environment
+- **Premium Storage Monitoring:** $10/month monitoring for comprehensive insights and analytics
+
+### Operational Excellence
+- **Minimal Log Management:** Significantly reduced need for active log offloading and maintenance
+- **Enhanced Reliability:** Multi-node architecture provides redundancy and fault tolerance
+- **Professional Tooling:** Access to full spectrum of AWS enterprise tools and resources
+- **Performance Headroom:** Substantial resource buffer for peak load scenarios
+
+### Learning & Development Value
+- **Advanced Architecture Experience:** Hands-on experience with distributed systems design
+- **Enterprise Monitoring:** Exposure to production-grade monitoring and observability tools
+- **Scalability Patterns:** Understanding of multi-node deployment strategies
+
+## Potential Challenges
+
+### Financial Considerations
+- **Premium Investment:** 11.8x increase over low-range budget ($349.48 vs $29.64)
+- **Significant Monthly Commitment:** $174.74/month represents substantial ongoing cost
+- **AWS Dependency:** Complete reliance on AWS ecosystem and pricing structure
+
+### Operational Complexity
+- **Advanced Architecture Management:** Multi-node systems require sophisticated operational knowledge
+- **Over-engineering Risk:** Potential for complexity beyond capstone project requirements
+- **Resource Optimization:** Challenge to fully utilize premium resource allocation
+
+### Risk Factors
+- **Budget Overrun Potential:** High baseline costs increase risk of exceeding financial limits
+- **Shared Account Constraints:** Premium resources still limited by shared AWS account policies
