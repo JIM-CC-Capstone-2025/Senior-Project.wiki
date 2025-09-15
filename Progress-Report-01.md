@@ -226,3 +226,24 @@ This premium-tier approach maximizes infrastructure capabilities through multi-n
 ### Risk Factors
 - **Budget Overrun Potential:** High baseline costs increase risk of exceeding financial limits
 - **Shared Account Constraints:** Premium resources still limited by shared AWS account policies
+
+# Timeline
+## 9/14-9/28
+**Infrastructure Setup**
+- During this period, we will implement our infrastructure on AWS
+- This includes our firewall, web server, webpage, Database, SOC, and our honeypot
+- Our SOC will be a local box, separated from our web boxes, and will be composed of an ELK Stack
+- All boxes will have an Elastic Agent and will send logs to our SOC box
+
+## 9/28-11/28
+**Data Collection**
+- During this period, we are letting infrastructure run
+- The point of this period to let our SOC collect data
+- We want our infrastructure to being poked and prodded at
+- This period is the most important, as we will use the data collected for our presentation
+
+## 11/28-12/8
+**Capstone Presentation**
+- During this period, we will use the data collected during the Data Collection phase to present our findings
+- Here we will explore topics such as, bad actor identity, what data was targeted, what forms of intrusion were used
+- We also will look at things like, what did our logs says, did our SOC detect any intrusions, what was left behind by bad actors
