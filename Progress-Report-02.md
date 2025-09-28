@@ -23,10 +23,10 @@ In this phase, we will be deploying all the services our infrastructure will be 
 
 This is where we setup our monitoring software and configure our security. In this phase, we will deploy elastic agents across all our boxes, ensuring comprehensive logs and alerts and setup. We will automate our data exports, and add intentional vulnerabilities to our honeypot. Finally(time permitting) we may set up advanced services such as VoIP.
 
-Phase 4:Data Collection
+## Phase 4:Data Collection
 
 This phase focuses on our system gaining data through attacks. Here is where we will open security groups to external access, promote our honeypot for attacks, and monitor and export data continuously. We also will be adding weekly data exports and analysis. If we do not gain enough data, we will open our system to controlled attack testing.
 
 ## Phase 5:Analysis and Presentation
 
-In our final phase, we will be analyzing all of the collected data and preparing our capstone presentation.
+In our final phase, we will be analyzing all of the collected data and preparing our capstone presentation. Here we will analyze attack patterns and intelligence, document our findings into a final report, create recommendations for a real world implementation, and prepare our presentation
