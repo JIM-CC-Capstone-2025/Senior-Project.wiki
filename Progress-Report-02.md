@@ -30,3 +30,19 @@ This phase focuses on our system gaining data through attacks. Here is where we 
 ## Phase 5:Analysis and Presentation
 
 In our final phase, we will be analyzing all of the collected data and preparing our capstone presentation. Here we will analyze attack patterns and intelligence, document our findings into a final report, create recommendations for a real world implementation, and prepare our presentation
+
+# Github Organization
+
+Within our github repository, we assigned IP Addresses, necessary specs for each machine, subnets, services, roles and external access for each machine within a table.
+
+| VM Name | RAM | Storage | Network | IP Address | External Access | Primary Services | Role in Honeypot |
+|---------|-----|---------|---------|------------|-----------------|------------------|------------------|
+| **web-jim** | 8 GB | 32 GB | Public Subnet | 10.0.1.100 | Yes (Elastic IP) | NGINX, PHP, Customer Portal | Primary attack vector and public entry point |
+| **db-jim** | 4 GB | 32 GB | Private Subnet | 10.0.2.10 | No | MySQL, Customer Data | Lateral movement target and data repository |
+| **soc-jim** | 16 GB | 100 GB | SOC Subnet | 10.0.3.10 | No | ELK Stack, Monitoring | Centralized logging and threat analysis |
+| **jump-jim** | 8 GB | 32 GB | Private Subnet | 10.0.2.30 | No | SSH, Telnet, Management Tools | Internal honeypot for privilege escalation |
+
+# AWS SSH Access Failure
+
+While configuring our ec2 instances with our provided AWS account, we ran into an SSH error. We have created a report on our issue, and also our steps in attempting to configure our EC2 instances. Here is our report, https://docs.google.com/document/d/1Mjd1cSdq7rQ6e_jdp4VWWbaFVOMaeKUCwomDHTtUWas/edit?usp=sharing
+
