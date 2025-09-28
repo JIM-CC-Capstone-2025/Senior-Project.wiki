@@ -1,3 +1,14 @@
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░<br>
+░░░░░░░██████╗░██████╗░██████╗░░░░░░██╗░░██╗░██╗██████╗░░░░░░░<br>
+░░░░░░██╔════╝██╔════╝██╔════╝░░░░░░██║░░██║███║╚════██╗░░░░░░<br>
+░░░░░░██║░░░░░██║░░░░░██║░░░░░█████╗███████║╚██║░█████╔╝░░░░░░<br>
+░░░░░░██║░░░░░██║░░░░░██║░░░░░╚════╝╚════██║░██║██╔═══╝░░░░░░░<br>
+░░░░░░╚██████╗╚██████╗╚██████╗░░░░░░░░░░░██║░██║███████╗░░░░░░<br>
+░░░░░░░╚═════╝░╚═════╝░╚═════╝░░░░░░░░░░░╚═╝░╚═╝╚══════╝░░░░░░<br>
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░<br>
+
+
+
 ## Project Overview
 JIM Telecommunications is a realistic telecommunications honeypot environment on AWS with the purpose to attract, capture, and analyze real-world cyber attacks targeting critical infrastructure. By simulating JIM Telecommunications with customer portals, billing systems, and network management platforms, we create a controlled environment to study attacker methodologies ranging from initial web exploitation to advanced persistent threats involving lateral movement and data exfiltration. Through comprehensive ELK stack monitoring, the project captures intelligence on threat actor behavior and techniques specifically targeting telecommunications infrastructure, providing valuable insights for defending critical national infrastructure and contributing to the broader cybersecurity knowledge base.
 
