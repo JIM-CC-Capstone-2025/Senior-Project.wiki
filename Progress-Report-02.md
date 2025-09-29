@@ -44,7 +44,8 @@ Within our github repository, we assigned IP Addresses, necessary specs for each
 
 # AWS SSH Access Failure
 
-While configuring our ec2 instances with our provided AWS account, we ran into an SSH error. We have created a report on our issue, and also our steps in attempting to configure our EC2 instances. Here is our report, https://docs.google.com/document/d/1Mjd1cSdq7rQ6e_jdp4VWWbaFVOMaeKUCwomDHTtUWas/edit?usp=sharing
+While configuring our ec2 instances with our provided AWS account, we ran into an SSH error. We have created a report on our issue, and also our steps in attempting to configure our EC2 instances. As our accounts were given to us, we have reached out to Adam inquiring on what the root of the issue is. Here is our report, https://docs.google.com/document/d/1Mjd1cSdq7rQ6e_jdp4VWWbaFVOMaeKUCwomDHTtUWas/edit?usp=sharing
+
 
 # JIM Telecommunications Task Checklist
 
