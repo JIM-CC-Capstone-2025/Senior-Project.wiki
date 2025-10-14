@@ -111,6 +111,22 @@ The frontend HTML is complete, but backend functionality requires complete reimp
    - Weak session management for session hijacking opportunities
    - File upload functionality with minimal validation
 
+### ELK Stack Progress
+
+**Kibana**
+- Currently running on localhost using port 5601
+- Kibana is currently working, detecting the elasticsearch instance and displaying at webpage http://localhost:5601
+- Need to configure dashboard to allow for us to track logs, and statuses of machines
+
+**Elasticsearch**
+- currently running at http://192.168.1.3:9200
+- running on ip because other machines' agents need to be able to reach and communicate with our elasticsearch database
+
+**Logging/filebeat**
+- Currently installed on soc-jim
+- Not configured yet, work in progress
+- Testing on soc-jim before deploying filebeat on other devices
+
 ### Recovery Timeline
 
 **Week of October 14-20:**
@@ -129,3 +145,6 @@ The frontend HTML is complete, but backend functionality requires complete reimp
 - Verify intentional vulnerabilities are exploitable
 - Ensure proper logging captures attack attempts
 - Final deployment preparation
+
+
+
