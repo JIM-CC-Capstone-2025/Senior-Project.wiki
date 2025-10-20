@@ -1,0 +1,23 @@
+# Overview
+
+This report involved the implementation of services on our Proxmox environment and looking into alternative options for gathering data.
+
+# Progress Completed:
+
+## Setup of our ELK Stack
+
+
+
+## Setup of our Webserver and DB VMs
+
+
+
+## Alternative options for gathering data
+
+With the significant setback last week, we have begun looking into different options for getting enough honeypot data. Initially, we were expecting to have many weeks to gather data from anyone on the internet, but seeing as this is going to be significantly reduced we have considered options including 1.) continuing with the original plan, 2.) testing ourselves, and 3.) Furkan has offered his pentesting classes as attackers for us to collect data. 
+
+### Option 1.
+
+### Option 2.
+
+### Option 3.
