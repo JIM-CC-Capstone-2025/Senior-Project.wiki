@@ -6,7 +6,19 @@ This report involved the implementation of services on our Proxmox environment a
 
 ## Setup of our ELK Stack
 
+* Kibana and Elasticsearch are configured
+ 
+* Kibana dashboard is up and working
 
+* Elasticsearch is receiving information
+
+* Keys have been generated and are stored in kibana.yml to allow for alerts to be set up
+
+* Default Elastic Alerts have been installed
+
+* Web, soc, db, jump and firewall have filebeat and metricbeat installed and configured
+
+* Kibana is tracking logs, and the status of each machine, such as CPU usage, RAM usage, and disk space
 
 ## Setup of our Webserver and DB VMs
 
