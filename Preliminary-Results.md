@@ -4,6 +4,16 @@ This report involved the implementation of services on our Proxmox environment a
 
 # Progress Completed:
 
+## AWS Budget
+
+
+## AWS Issues
+
+
+## AWS Setback (Migration to Proxmox)
+
+
+
 ## Setup of our ELK Stack
 
 * Kibana and Elasticsearch are configured
