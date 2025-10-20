@@ -39,3 +39,5 @@ With the significant setback last week, we have begun looking into different opt
 ### Option 2.
 
 ### Option 3.
+
+Furkan has floated the idea of us giving our environment to the eth hack 1 or 2 classes depending on firewall configuration. This would allow us to collect data on current college students actively learning and participating within the realm of ethical hacking. At the current state, we could probably give it to the eth hack 1 students as their is no active firewall rules that segregate connections, if we were to implement a firewall, we would purposefully add one or two vulnerabilities and see if students in eth hack 2 would be able to discover these exploits and use them to gain root access.
