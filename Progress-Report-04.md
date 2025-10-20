@@ -22,7 +22,13 @@ This report involved the implementation of services on our Proxmox environment a
 
 ## Setup of our Webserver and DB VMs
 
+### Webserver
 
+### Database
+
+We have installed our MariaDB server and have begun integrating it with our webserver so we can begin collecting data.
+
+We intend to create scripts that will run periodically every day to create 2-4 new users randomly throughout the day, as well as perform some other general functions.
 
 ## Alternative options for gathering data
 
