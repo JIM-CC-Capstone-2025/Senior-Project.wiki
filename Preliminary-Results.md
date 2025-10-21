@@ -21,9 +21,36 @@ During our AWS environment setup stage, we encountered a significant issue that 
 
 We tried various troubleshooting methods - both by ourselves and requesting help from Furkan Paligu and Adam Goldstein. A summary of our issues can be found [here](https://docs.google.com/document/d/1Mjd1cSdq7rQ6e_jdp4VWWbaFVOMaeKUCwomDHTtUWas/edit?tab=t.0). We believe we have narrowed down the root cause of the issue to be an organizational permissions issue that prevents us from accessing our boxes and our boxes from reaching the internet. We approached Adam Goldstein to see if he could find a solution; Adam stated that he would take a look at get back to us and after multiple follow ups with no useful help, we abandoned the AWS approach.
 
-## AWS Setback (Migration to Proxmox)
+## Setbacks
 
-After abandoning AWS, we decided to continue in Proxmox on the cyber.local network. 
+### AWS Setback (Migration to Proxmox)
+
+After abandoning AWS, we decided to continue in Proxmox on the cyber.local network. This comes with some advantages and disadvantages:
+
+- Advantages
+    - Immediate access and control over all virtual machines
+    - Faster iteration cycles for configuration and testing
+    - No cloud service costs during development period
+    - Direct network visibility for troubleshooting
+    - Flexibility to migrate back to AWS if connectivity issues are resolved
+- Disadvantages
+    - We must consider how we want to make this honeypot accessible to the internet, as allowing attackers to access it is the main intent. 
+
+This migration does not generally affect our intended infrastructure, except for the new creation of a firewall. However, this is not that significant of a change and will not be an issue.
+
+### Webserver and Database Setbacks
+
+This is likely the biggest setback we have experienced thus far; our files for the webserver and database configurations were lost due to a laptop hardware failure and must be recreated. 
+
+Lost Components:
+- Complete NGINX web server configuration files
+- PHP application code for customer portal
+- MySQL database schema and structure
+- Sample telecommunications customer data
+- Database user accounts and permissions
+- Integration scripts between web application and database
+
+So far, we have recovered our frontend sections of the webserver and are finishing the backend stuff. @isaiah
 
 ## Setup of our ELK Stack
 
