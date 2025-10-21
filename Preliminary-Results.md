@@ -55,22 +55,18 @@ So far, we have recovered our frontend sections of the webserver and are finishi
 ## Setup of our ELK Stack
 
 * Kibana and Elasticsearch are configured
- 
 * Kibana dashboard is up and working
-
 * Elasticsearch is receiving information
-
 * Keys have been generated and are stored in kibana.yml to allow for alerts to be set up
-
 * Default Elastic Alerts have been installed
-
 * Web, soc, db, jump and firewall have filebeat and metricbeat installed and configured
-
 * Kibana is tracking logs, and the status of each machine, such as CPU usage, RAM usage, and disk space
 
 ## Setup of our Webserver and DB VMs
 
 ### Webserver
+
+@isaiah
 
 ### Database
 
@@ -84,8 +80,18 @@ With the significant setback last week, we have begun looking into different opt
 
 ### Option 1.
 
+If we continue with the original plan, we have no to way to guarantee that we will collect enough data with the time remaining. Due to setbacks, we have a fraction of the time that we had originally planned and this path heavily depends on external sources, leaving us at the mercy of strangers.
+
 ### Option 2.
+
+By testing ourselves, we could try to generate as much data as possible and use this as the basis of our report.
+
+Alternatively, we could consider a way to systematically implement exploits and abuse them ourselves to test data. We could consider some type of remediation avenue, where we implement a version of a software with a CVE, use the CVE to exploit the service, collect data, and then implement a patch. 
 
 ### Option 3.
 
 Furkan has floated the idea of us giving our environment to the eth hack 1 or 2 classes depending on firewall configuration. This would allow us to collect data on current college students actively learning and participating within the realm of ethical hacking. At the current state, we could probably give it to the eth hack 1 students as their is no active firewall rules that segregate connections, if we were to implement a firewall, we would purposefully add one or two vulnerabilities and see if students in eth hack 2 would be able to discover these exploits and use them to gain root access.
+
+### Secret 4th option
+
+We could do some combination of the three and use this data as the basis of our final report.
