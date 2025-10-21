@@ -52,7 +52,19 @@ Lost Components:
 - Database user accounts and permissions
 - Integration scripts between web application and database
 
-So far, we have recovered our frontend sections of the webserver and are finishing the backend stuff. @isaiah
+Aside from some minor aspects, we have recovered a good portion of our frontend sections of the webserver and are working to finish the backend work. 
+
+Since the hardware failure, we have made significant progress in rebuilding:
+**Completed**:
+
+* Website Frontend: Complete HTML/CSS redesign of JIM Telecommunications site with homepage, services, about, and contact pages
+* Backend Application: PHP-based customer portal with login, dashboard, billing, and support ticket systems
+
+**Planned Implementation**:
+
+* Database Infrastructure: MySQL schema designed with 9 tables for customers, service plans, invoices, and payment methods - ready for deployment on db-jim
+* Sample Data Generation: Scripts prepared to populate database with realistic telecommunications data for customer accounts
+* Vulnerability Integration: Intentional security weaknesses (SQL injection, XSS, file upload) to be implemented for honeypot research purposes
 
 ## Setup of our ELK Stack
 
@@ -68,7 +80,9 @@ So far, we have recovered our frontend sections of the webserver and are finishi
 
 ### Webserver
 
-@isaiah
+The web-jim VM has been configured with working internet on the DMZ network. After this basic user accounts were created, and various core dependencies were installed. Nginx was then installed, and updated with our most recent webpage. 
+
+Various work still needs to be done to connect our systems to the jim-db server and ensure our systems are working as intended. After confirming working functionality, work will be done to introduce vulnerabilities into our environment, such as outdated version of Nginx with known vulnerabilities.
 
 ### Database
 
