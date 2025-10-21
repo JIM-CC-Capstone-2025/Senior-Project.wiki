@@ -55,6 +55,7 @@ Lost Components:
 Aside from some minor aspects, we have recovered a good portion of our frontend sections of the webserver and are working to finish the backend work. 
 
 Since the hardware failure, we have made significant progress in rebuilding:
+
 **Completed**:
 
 * Website Frontend: Complete HTML/CSS redesign of JIM Telecommunications site with homepage, services, about, and contact pages
