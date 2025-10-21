@@ -58,13 +58,20 @@ Since the hardware failure, we have made significant progress in rebuilding:
 **Completed**:
 
 * Website Frontend: Complete HTML/CSS redesign of JIM Telecommunications site with homepage, services, about, and contact pages
-* Backend Application: PHP-based customer portal with login, dashboard, billing, and support ticket systems
+* Images: Most of the webpage's images have been found and added to the webpage.
+* Backend Application: PHP-based customer portal with login, dashboard, billing, and support ticket systems (still in need of testing)
 
 **Planned Implementation**:
 
-* Database Infrastructure: MySQL schema designed with 9 tables for customers, service plans, invoices, and payment methods - ready for deployment on db-jim
+* Database Infrastructure: MySQL schema designed with tables for customers, service plans, invoices, and payment methods - ready for deployment on db-jim
 * Sample Data Generation: Scripts prepared to populate database with realistic telecommunications data for customer accounts
 * Vulnerability Integration: Intentional security weaknesses (SQL injection, XSS, file upload) to be implemented for honeypot research purposes
+
+<div align="center">
+<img width="420" height="auto" alt="image" src="https://github.com/user-attachments/assets/c93d1ba0-d01d-48eb-adbd-6875416eb06c" />
+<br>
+<b>Screenshot of the recovered homepage</b> 
+</div><br>
 
 ## Setup of our ELK Stack
 
