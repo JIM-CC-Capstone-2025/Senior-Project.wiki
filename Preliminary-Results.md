@@ -6,13 +6,24 @@ This report involved the implementation of services on our Proxmox environment a
 
 ## AWS Budget
 
+Our proposed budgets included the following:
+
+| Name | Total Cost | Info | Link |
+| --- | --- | --- | --- |
+| Low Range | $29.64 | This minimal-cost approach prioritizes leveraging existing infrastructure and free/low-cost services to maximize resource allocation while maintaining project functionality through a hybrid cloud-local architecture. | [Here](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Progress-Report-01#low-range-budget-analysis)
+| Mid-Range | $168.90 | This mid-tier approach consolidates all infrastructure within AWS, providing centralized management and enhanced monitoring capabilities while maintaining cost consciousness through regular SOC data exports. | [Here](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Progress-Report-01#mid-range-budget-analysis) |
+| Mid-High Range | $224.38 | This premium approach consolidates entire infrastructure within AWS while providing enhanced performance through additional RAM and storage resources. Focuses on optimal performance and comprehensive monitoring for a production-ready demonstration. | [Here](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Progress-Report-01#mid-high-range-budget-analysis) |
+| High-End Budget | $349.48 | This premium-tier approach maximizes infrastructure capabilities through multi-node architecture and comprehensive monitoring. Designed for enterprise-grade performance with advanced logging capabilities and minimal operational constraints. | [Here](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Progress-Report-01#high-end-budget-analysis) |
 
 ## AWS Issues
 
+During our AWS environment setup stage, we encountered a significant issue that prevented us from being able to connect to our EC2 instances in any meaningful capacity. We needed to be able to SSH into our boxes to begin installing services and progressing with our project, but were unable.
+
+We tried various troubleshooting methods - both by ourselves and requesting help from Furkan Paligu and Adam Goldstein. A summary of our issues can be found [here](https://docs.google.com/document/d/1Mjd1cSdq7rQ6e_jdp4VWWbaFVOMaeKUCwomDHTtUWas/edit?tab=t.0). We believe we have narrowed down the root cause of the issue to be an organizational permissions issue that prevents us from accessing our boxes and our boxes from reaching the internet. We approached Adam Goldstein to see if he could find a solution; Adam stated that he would take a look at get back to us and after multiple follow ups with no useful help, we abandoned the AWS approach.
 
 ## AWS Setback (Migration to Proxmox)
 
-
+After abandoning AWS, we decided to continue in Proxmox on the cyber.local network. 
 
 ## Setup of our ELK Stack
 
