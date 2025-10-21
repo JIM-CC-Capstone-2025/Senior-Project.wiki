@@ -15,6 +15,8 @@ Our proposed budgets included the following:
 | Mid-High Range | $224.38 | This premium approach consolidates entire infrastructure within AWS while providing enhanced performance through additional RAM and storage resources. Focuses on optimal performance and comprehensive monitoring for a production-ready demonstration. | [Here](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Progress-Report-01#mid-high-range-budget-analysis) |
 | High-End Budget | $349.48 | This premium-tier approach maximizes infrastructure capabilities through multi-node architecture and comprehensive monitoring. Designed for enterprise-grade performance with advanced logging capabilities and minimal operational constraints. | [Here](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Progress-Report-01#high-end-budget-analysis) |
 
+We were approved for the High-End budget and moved forward with using AWS.
+
 ## AWS Issues
 
 During our AWS environment setup stage, we encountered a significant issue that prevented us from being able to connect to our EC2 instances in any meaningful capacity. We needed to be able to SSH into our boxes to begin installing services and progressing with our project, but were unable.
