@@ -259,7 +259,7 @@ session_start();
 ```
 
 <div align="center">
-![Animation](https://github.com/user-attachments/assets/0f71c11c-77a7-4daf-ac68-3636296b9ebb)
+<img src="https://github.com/user-attachments/assets/0f71c11c-77a7-4daf-ac68-3636296b9ebb">
 <br>
 <b>PHP submissions through the webpage</b> 
 </div><br>
