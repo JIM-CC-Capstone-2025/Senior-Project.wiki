@@ -264,11 +264,9 @@ session_start();
 <b>PHP submissions through the webpage</b> 
 </div><br>
 
-
-
-
-
 ### Jump Box Setup
+
+Jump box has a vulnerable OpenSSH version installed and running, allowing for an attack vector for the box.
 
 # Attack Methods
 
