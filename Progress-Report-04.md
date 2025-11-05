@@ -1,6 +1,24 @@
 # Navigation
+- [Progress Completed](#progress-completed)
+  - [SOC Setup](#soc-setup)
+- [Database Server (db-jim) Configuration](#database-server-db-jim-configuration)
+  - [System Setup](#system-setup)
+  - [MySQL Installation and Initial Configuration](#mysql-installation-and-initial-configuration)
+  - [Network Configuration for Remote Access](#network-configuration-for-remote-access)
+  - [Database Schema Deployment](#database-schema-deployment)
+  - [Verification and Testing](#verification-and-testing)
+- [Web Server (web-jim) Configuration](#web-server-web-jim-configuration)
+  - [System Setup](#system-setup-1)
+  - [NGINX and PHP Installation](#nginx-and-php-installation)
+  - [NGINX Configuration for PHP Processing](#nginx-configuration-for-php-processing)
+  - [Website Deployment](#website-deployment)
+  - [MySQL Client Installation](#mysql-client-installation)
+  - [Database Connectivity Testing](#database-connectivity-testing)
+  - [PHP Database Configuration](#php-database-configuration)
+  - [Jump Box Setup](#jump-box-setup)
+- [Attack Methods](#attack-methods)
 
-## Overview
+
 
 ## Progress Completed
 
