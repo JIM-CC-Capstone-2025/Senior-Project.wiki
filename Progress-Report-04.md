@@ -8,7 +8,7 @@ This report completed our infrastructure pivot from AWS to Proxmox. This was a s
 
 ### SOC Setup
 
-Our ELK stack has rules and alerts configured so that we can more easily determine what events are happening. We are not expecting to use this setup for any sort of IR activity, but it is important to be able to gauge that there is activity.
+Our ELK stack has rules and alerts configured so that we can more easily determine what events are happening. We are not expecting to use this setup for any sort of IR activity, but it is important to be able to gauge that there is activity. We also have created a new database box, so the new box has taken over using the agent. We have also configured SQL Logs, so now we can see the logs of all the queries run going forward.
 
 We have created sample alerts to ensure that it works:  
 <img width="1009" height="487" alt="image" src="https://github.com/user-attachments/assets/37f06bce-66a8-46a4-92d7-37fd1d65980b" />
