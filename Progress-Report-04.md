@@ -270,6 +270,8 @@ session_start();
 
 ### Jump Box Setup
 
+# Attack Methods
 
-### AD Setup
+We have planned attack vectors for each box and CVEs can be found for each vulnerability we have built in.
 
+<img width="967" height="753" alt="Untitled-2025-11-05-1734(1)" src="https://github.com/user-attachments/assets/72080257-1d6d-4581-bc6e-0e7956f0f6c9" />
