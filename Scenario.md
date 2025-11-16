@@ -19,12 +19,9 @@ Find a foothold into the target and enumerate the internal network. Include the 
 - Vulnerabilities
 
 ### Deliverable 3
-Gain access to the other machines. Document how you did this by providing commands and screenshots.
-
-### Deliverable 4
 Look for sensitive data that the organization wants to protect. Document how you found it and provide a screenshot of some of the data.
 
-### Deliverable 5
+### Deliverable 4
 Provide details on how the organization could improve their security.
 
 
