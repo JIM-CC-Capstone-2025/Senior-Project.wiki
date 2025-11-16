@@ -58,8 +58,10 @@ run
 Example using `unix_users.txt`  
 <img width="741" height="436" alt="msfconsole" src="https://github.com/user-attachments/assets/0ef2172b-6bcc-450e-8e5a-bd48884addb7" />
 
-Since this only provides users, I move to the website. I can try logging in using a user I found:  
-[screenshot]
+Since this only provides users, I move to the website. There are many submission fields on both the homepage and the contact page - this might be exploitable. First, we'll trying logging in:  
+<img width="252" height="219" alt="image" src="https://github.com/user-attachments/assets/835501a8-9a8f-4f82-9afc-7930f9d1f8f8" />
+
+
 
 
 ## Deliverable 3
