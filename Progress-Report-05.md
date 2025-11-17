@@ -22,7 +22,7 @@ At this point our environment was completed, and readied for passing on to attac
 ### Webpage Development
 ### SOC Development
 ### Firewall Configurations
-### `jump02-Confgiguration
+### `jump02-jim` Configuration
 ### Penetration testing
 ### Assignment Development
 ### System Prepping
