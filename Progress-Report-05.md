@@ -23,6 +23,9 @@ At this point our environment was completed, and readied for passing on to attac
 
 ### Webpage Development
 ### SOC Development
+
+Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to setup, we had already had filebeat installed on our DB box, it was a matter of enabling the nginx module. Running that command enabled the modules.d file that I modified with the paths of the nginx log files. 
+
 ### Firewall Configurations
 ### `jump02-jim` Configuration
 ### Penetration testing
