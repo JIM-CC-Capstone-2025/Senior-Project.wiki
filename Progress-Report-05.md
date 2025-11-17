@@ -18,6 +18,8 @@ At this point our environment was completed, and readied for passing on to attac
 * System prepping:
     * Removed/disabled our standard users/accounts.
     * Changed temporary passwords within various system.
+* VM Deployments:
+    * Deployed VMs to the ETHHACK environment.
 
 ### Webpage Development
 ### SOC Development
@@ -26,3 +28,4 @@ At this point our environment was completed, and readied for passing on to attac
 ### Penetration testing
 ### Assignment Development
 ### System Prepping
+### VM Deployment
