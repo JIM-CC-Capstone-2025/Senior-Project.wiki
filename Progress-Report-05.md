@@ -18,3 +18,11 @@ At this point our environment was completed, and readied for passing on to attac
 * System prepping:
     * Removed/disabled our standard users/accounts.
     * Changed temporary passwords within various system.
+
+### Webpage Development
+### SOC Development
+### Firewall Configurations
+### `jump02-Confgiguration
+### Penetration testing
+### Assignment Development
+### System Prepping
