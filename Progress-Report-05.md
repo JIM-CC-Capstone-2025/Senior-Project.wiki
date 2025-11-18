@@ -22,6 +22,41 @@ At this point our environment was completed, and readied for passing on to attac
     * Deployed VMs to the ETHHACK environment.
 
 ### Webpage Development
+
+## Dashboard Evolution
+
+The initial dashboard implementation was minimal, displaying only basic customer information in a simple card layout. After review, we determined it needed significantly more functionality and polish.
+
+#### Enhanced Dashboard Features
+
+We redesigned the dashboard as a multi-tabbed interface with five main sections:
+
+**Overview Tab**: Displays account summary information, data usage visualization with a colored progress bar showing monthly consumption, and quick action buttons linking to common tasks like paying bills and contacting support.
+
+**My Services Tab**: Shows all active service plans in a professional table format with service type, plan name, monthly cost, activation date, and color-coded status badges. Includes links to upgrade services or request changes.
+
+**Billing Tab**: Presents invoice history in tabular format with payment status indicators and dates. Displays saved payment methods with masked card numbers. Originally the "Add Payment Method" button was non-functional, which we addressed with a separate page.
+
+**Support Tab**: Lists recent support tickets with subjects, messages, status badges, and timestamps. Includes contact information for phone and email support.
+
+**Account Settings Tab**: Provides an editable form for updating contact information (email, phone, address details) with real-time database updates. Originally included non-functional security buttons which we later implemented as separate pages.
+
+The dashboard integrates the JIM Telecommunications logo in the header and uses JavaScript for seamless tab switching without page reloads.
+
+#### Additional Supporting Pages
+
+To complete the dashboard functionality, we developed several additional PHP files:
+
+**support.php**: Standalone support ticket page featuring the JIM logo and consistent navigation. Allows customers to submit new support tickets with subject and message fields. Displays ticket history with status indicators and creation timestamps. Includes intentional XSS vulnerabilities through unsanitized message storage.
+
+**add-payment.php**: Dedicated page for adding payment methods. Accepts card number, expiry date, CVV, and billing address. Stores information directly in the database without encryption (intentional vulnerability for honeypot purposes). Includes success messaging and proper navigation back to dashboard.
+
+**change-password.php**: Password change functionality that verifies current password, validates new password confirmation and minimum length requirements, then updates the customer record. Passwords are stored in plaintext (intentionally insecure) to facilitate honeypot research.
+
+**invoice.php**: Invoice viewer displaying company letterhead, customer billing information, itemized service charges, and payment details. Includes print functionality and is intentionally vulnerable to unauthorized access through unvalidated invoice ID parameters.
+
+**contact-submit.php**: Processes contact form submissions from the public website, stores inquiries in the database, and displays a thank you message with options to return to the homepage.
+
 ### SOC Development
 
 Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to setup, we had already had filebeat installed on our DB box, it was a matter of enabling the db module. Running that command enabled the modules.d file that I modified with the paths of the db log files. I verified that these showed up in our Kibana instance, which they did. Ngnix was a little harder. Same process in enabling the module using filebeat, however nginx splits its logs separate files. This is easily specifiable in the modules.d log by using a *. However when I attempted to do this it didn't populate Kibana and crashed filebeat. I tested the configuration multiple times, and it passed each time, however it still kept crashing filebeat. I finally deleted and readded the modules.d file, and it fixed it. Best guess is some error in the syntax that I couldn't find. Finally restarting filebeat worked, and it populated in Kibana.
