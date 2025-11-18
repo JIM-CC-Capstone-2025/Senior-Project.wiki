@@ -95,8 +95,19 @@ The local firewall on `soc-jim` was adjust to disabled ping, SSH, HTTP, and HTTP
 Additionally `fw-jim` has been adjusted, preventing outside web access to `web01-jim`. 
 
 ### `jump02-jim` Configuration
-### Penetration testing
-### Assignment Development
+
+`jump02-jim` was remade on a Debian9 box to utilize an old SSH CVE that allows for user enumeration. The box was initially set up without using network mirrors and then [this](https://github.com/JIM-CC-Capstone-2025/Senior-Project/blob/main/openssh/script.sh) script was run on the box to complete the SSH setup.
+
+Next, users were created and a new firewall rule was created to allow for port forwarding SSH to the new box.
+
+<img width="388" height="228" alt="image" src="https://github.com/user-attachments/assets/bf3eefcf-9135-4e76-9ada-e6af08d47a20" />
+
+### Assignment Development & Penetration Testing
+
+As requested, a extra credit assignment and a sample techjournal were created - they can both be found [here.](https://github.com/JIM-CC-Capstone-2025/Senior-Project/wiki/Scenario)
+
+The assignment expects that users will use `nmap`, `ssh`, their favorite brute-forcing tool, and a tool like `hashcat`. 
+
 ### System Prepping
 
 We disabled the users on our environment, minus SOC and vyos and created new users with passwords found in rockyou.txt in preparation for deployment to the Ethical Hacking 1 class. Generic user accounts were also created.
