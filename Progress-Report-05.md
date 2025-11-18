@@ -24,11 +24,14 @@ At this point our environment was completed, and readied for passing on to attac
 ### Webpage Development
 ### SOC Development
 
-Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to setup, we had already had filebeat installed on our DB box, it was a matter of enabling the nginx module. Running that command enabled the modules.d file that I modified with the paths of the nginx log files. 
+Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to setup, we had already had filebeat installed on our DB box, it was a matter of enabling the db module. Running that command enabled the modules.d file that I modified with the paths of the db log files. I verified that these showed up in our Kibana instance, which they did. Ngnix was a little harder. Same process in enabling the module using filebeat, however nginx splits its logs separate files. This is easily specifiable in the modules.d log by using a *. However when I attempted to do this it didn't populate Kibana and crashed filebeat. I tested the configuration multiple times, and it passed each time, however it still kept crashing filebeat. I finally deleted and readded the modules.d file, and it fixed it. Best guess is some error in the syntax that I couldn't find. Finally restarting filebeat worked, and it populated in Kibana.
 
 ### Firewall Configurations
 ### `jump02-jim` Configuration
 ### Penetration testing
 ### Assignment Development
 ### System Prepping
+
+We disabled the users on our environment, minus SOC and vyos and created new users with passwords found in rockyou.txt in preperation for deployment to the Ethical Hacking 1 class.
+
 ### VM Deployment
