@@ -117,3 +117,4 @@ The assignment expects that users will use `nmap`, `ssh`, their favorite brute-f
 We disabled the users on our environment, minus SOC and vyos and created new users with passwords found in rockyou.txt in preparation for deployment to the Ethical Hacking 1 class. Generic user accounts were also created.
 
 ### VM Deployment
+After confirming working functionality and vulnerabilities, the VM environment was cloned into the ETHHACK-01 section within Proxmox, and students were deployed a new `kali-jim` VM for working within our environment. This required additional reconfiguration on various course gateways and firewalls. These were quality checked along with the various VMs.
