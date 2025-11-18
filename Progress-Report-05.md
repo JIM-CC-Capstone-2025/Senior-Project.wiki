@@ -81,6 +81,10 @@ Nginx Log
 
 Db Logs
 
+<img width="639" height="307" alt="image" src="https://github.com/user-attachments/assets/a099712f-9434-46f5-9bd3-4bc942144e27" />
+
+Jump02 SSH log
+
 ### Firewall Configurations
 
 The local firewall on `soc-jim` was adjust to disabled ping, SSH, HTTP, and HTTPs access. This was done in the goal to make the SOC box as invisible as possible. 
