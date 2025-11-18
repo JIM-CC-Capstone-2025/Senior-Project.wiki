@@ -80,6 +80,33 @@ test', (SELECT GROUP_CONCAT(username,':',password) FROM customers), 'test', 'tes
 
 <img width="761" height="569" alt="image" src="https://github.com/user-attachments/assets/1aa1297f-68db-42c2-b5c8-cfb089e6c4b9" />
 
+Since this is only user information, we will have to brute force the SSH password. Let's just go for a user called `user`.
+
+[assume there is an image here about getting in - brute forcing will take a while]
+
+Now that we know the password, let's enumerate the rest of the network. We start by opening an SSH tunnel for our nmap traffic and then scan with nmap: 
+
+<img width="1515" height="646" alt="image" src="https://github.com/user-attachments/assets/e36fa29e-9832-456d-84c0-426138780775" />
+
+(cheating to show output since I know where nginx is)
+
+<img width="776" height="409" alt="image" src="https://github.com/user-attachments/assets/c5893ec2-882b-433d-b2f5-6ed79bbd9b41" />
+
+<img width="772" height="373" alt="image" src="https://github.com/user-attachments/assets/208cbcf4-0831-48b9-a5fb-75df6a235696" />
+
+Now we try the same password to get into nginx:
+
+<img width="788" height="241" alt="image" src="https://github.com/user-attachments/assets/3ff62092-34f2-439e-9450-e9ce00679fd7" />
+
+It's just some files for nginx, nothing interesting.
+
+Let's try the mysql server via same login method - it works.  
+
+Ok, now there is a mysqld service running:  
+<img width="786" height="232" alt="image" src="https://github.com/user-attachments/assets/3ea8c568-b580-4718-9bea-733898b446b2" />
+
+Let's try to log in: 
+
 
 
 ## Deliverable 3
