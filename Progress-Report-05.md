@@ -77,7 +77,9 @@ Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to
 
 Nginx Log
 
+<img width="807" height="201" alt="image" src="https://github.com/user-attachments/assets/96cccfac-6ffa-4b84-ae38-4d9ceef62800" />
 
+Db Logs
 
 ### Firewall Configurations
 
