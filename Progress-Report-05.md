@@ -26,6 +26,12 @@ At this point our environment was completed, and readied for passing on to attac
 
 Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to setup, we had already had filebeat installed on our DB box, it was a matter of enabling the db module. Running that command enabled the modules.d file that I modified with the paths of the db log files. I verified that these showed up in our Kibana instance, which they did. Ngnix was a little harder. Same process in enabling the module using filebeat, however nginx splits its logs separate files. This is easily specifiable in the modules.d log by using a *. However when I attempted to do this it didn't populate Kibana and crashed filebeat. I tested the configuration multiple times, and it passed each time, however it still kept crashing filebeat. I finally deleted and readded the modules.d file, and it fixed it. Best guess is some error in the syntax that I couldn't find. Finally restarting filebeat worked, and it populated in Kibana.
 
+<img width="499" height="145" alt="image" src="https://github.com/user-attachments/assets/9e2577e0-178c-4c03-94f8-24334fec04da" />
+
+Nginx Log
+
+
+
 ### Firewall Configurations
 
 The local firewall on `soc-jim` was adjust to disabled ping, SSH, HTTP, and HTTPs access. This was done in the goal to make the SOC box as invisible as possible. 
