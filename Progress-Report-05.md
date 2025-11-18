@@ -23,7 +23,7 @@ At this point our environment was completed, and readied for passing on to attac
 
 ### Webpage Development
 
-## Dashboard Evolution
+#### Dashboard Evolution
 
 The initial dashboard implementation was minimal, displaying only basic customer information in a simple card layout. After review, we determined it needed significantly more functionality and polish.
 
