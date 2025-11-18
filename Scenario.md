@@ -102,17 +102,35 @@ It's just some files for nginx, nothing interesting.
 
 Let's try the mysql server via same login method - it works.  
 
+## Deliverable 3
+> Look for sensitive data that the organization wants to protect. Document how you found it and provide a screenshot of some of the data.
+
 Ok, now there is a mysqld service running:  
 <img width="786" height="232" alt="image" src="https://github.com/user-attachments/assets/3ea8c568-b580-4718-9bea-733898b446b2" />
 
 Let's try to log in: 
 
+<img width="791" height="111" alt="image" src="https://github.com/user-attachments/assets/11c3ab0b-1864-4731-b827-604f520ded11" />
 
+Ok, time for hashcat 
 
-## Deliverable 3
-> Look for sensitive data that the organization wants to protect. Document how you found it and provide a screenshot of some of the data.
+[fast forward a bunch of time bc I know the password :) ]
 
+Cool, we're in!  
+<img width="746" height="243" alt="image" src="https://github.com/user-attachments/assets/5b10c246-fcbc-4bb6-84ca-6de863c12cb9" />
 
+Time to dump the databases and tables:  
+
+<img width="318" height="270" alt="image" src="https://github.com/user-attachments/assets/935cc4ed-87a9-478f-a93e-7cac95962e40" />
+
+<img width="705" height="418" alt="image" src="https://github.com/user-attachments/assets/a92ae3a9-fb4f-486d-97fc-84373d9174e4" />
+
+Some sample data:  
+<img width="1528" height="424" alt="image" src="https://github.com/user-attachments/assets/6fe19b3e-aa43-4460-8e13-fab6ada4b797" />
+
+Yippie!
 
 ## Deliverable 4
 > Provide details on how the organization could improve their security.
+
+Insert words here
