@@ -28,7 +28,16 @@ Our SOC box is now collecting both DB logs and Apache Logs. DB logs were easy to
 
 ### Firewall Configurations
 
-The local firewall on `soc-jim` was adjust to disabled ping, SSH, HTTP, and HTTPs access. This was done in the goal to make the SOC box as invisible as possible. Additionally `fw-jim` has been adjusted, preventing outside web access to `web01-jim`. 
+The local firewall on `soc-jim` was adjust to disabled ping, SSH, HTTP, and HTTPs access. This was done in the goal to make the SOC box as invisible as possible. 
+
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/21977e64-5c86-45f5-988b-463005dbad42" />
+<br>
+<b>Firewall rules on `soc-jim`</b> 
+</div><br>
+
+Additionally `fw-jim` has been adjusted, preventing outside web access to `web01-jim`. 
 
 ### `jump02-jim` Configuration
 ### Penetration testing
