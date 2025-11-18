@@ -1,4 +1,17 @@
 # Navigation
+
+- [Progress Completed](#progress-completed)
+- [Webpage Development](#webpage-development)
+  - [Dashboard Evolution](#dashboard-evolution)
+  - [Enhanced Dashboard Features](#enhanced-dashboard-features)
+  - [Additional Supporting Pages](#additional-supporting-pages)
+- [SOC Development](#soc-development)
+- [Firewall Configurations](#firewall-configurations)
+- [`jump02-jim` Configuration](#jump02-jim-configuration)
+- [Assignment Development & Penetration Testing](#assignment-development--penetration-testing)
+- [System Prepping](#system-prepping)
+- [VM Deployment](#vm-deployment)
+
 ## Progress completed
 At this point our environment was completed, and readied for passing on to attackers. This included:
 * Webpage development:
