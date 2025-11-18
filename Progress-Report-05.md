@@ -33,25 +33,25 @@ We redesigned the dashboard as a multi-tabbed interface with five main sections:
 
 **Overview Tab**: Displays account summary information, data usage visualization with a colored progress bar showing monthly consumption, and quick action buttons linking to common tasks like paying bills and contacting support.
 
-<img width="1147" height="651" alt="image" src="https://github.com/user-attachments/assets/b998deb0-1e45-4b58-ad1f-cd0339d33dfa" />
+<img alt="image" src="https://github.com/user-attachments/assets/b998deb0-1e45-4b58-ad1f-cd0339d33dfa" />
 
 
 **My Services Tab**: Shows all active service plans in a professional table format with service type, plan name, monthly cost, activation date, and color-coded status badges. Includes links to upgrade services or request changes.
 
-<img width="1175" height="513" alt="image" src="https://github.com/user-attachments/assets/88af02f1-33e3-4e06-b810-d2c45beac96d" />
+<img src="https://github.com/user-attachments/assets/88af02f1-33e3-4e06-b810-d2c45beac96d" />
 
 **Billing Tab**: Presents invoice history in tabular format with payment status indicators and dates. Displays saved payment methods with masked card numbers. Originally the "Add Payment Method" button was non-functional, which we addressed with a separate page.
 
-<img width="1150" height="581" alt="image" src="https://github.com/user-attachments/assets/dbcdfafe-6cf2-4314-a53d-379cfe54881f" />
+<img src="https://github.com/user-attachments/assets/dbcdfafe-6cf2-4314-a53d-379cfe54881f" />
 
 **Support Tab**: Lists recent support tickets with subjects, messages, status badges, and timestamps. Includes contact information for phone and email support.
 
-<img width="1125" height="639" alt="image" src="https://github.com/user-attachments/assets/ae6f6819-00a9-429c-83af-1624b189903a" />
+<img src="https://github.com/user-attachments/assets/ae6f6819-00a9-429c-83af-1624b189903a" />
 
 
 **Account Settings Tab**: Provides an editable form for updating contact information (email, phone, address details) with real-time database updates. Originally included non-functional security buttons which we later implemented as separate pages.
 
-<img width="1142" height="654" alt="image" src="https://github.com/user-attachments/assets/e9c6aff5-2b7d-4d36-b82a-a23f514d1d01" />
+<img src="https://github.com/user-attachments/assets/e9c6aff5-2b7d-4d36-b82a-a23f514d1d01" />
 
 The dashboard integrates the JIM Telecommunications logo in the header and uses JavaScript for seamless tab switching without page reloads.
 
