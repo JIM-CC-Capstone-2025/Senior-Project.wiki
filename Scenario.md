@@ -61,7 +61,17 @@ Example using `unix_users.txt`
 Since this only provides users, I move to the website. There are many submission fields on both the homepage and the contact page - this might be exploitable. First, we'll trying logging in:  
 <img width="252" height="219" alt="image" src="https://github.com/user-attachments/assets/835501a8-9a8f-4f82-9afc-7930f9d1f8f8" />
 
+This fails, but we know it's a php file. This means we can try some sql injection, assuming there is a database there.
 
+We'll try on user `jdoe` with the following input:
+```
+jdoe' OR '1'='1
+```
+<img width="400" height="278" alt="image" src="https://github.com/user-attachments/assets/702210f7-85fb-4f6a-8c2b-7e4c41917ae6" />
+
+Hey look, we're in.
+
+<img width="1603" height="780" alt="image" src="https://github.com/user-attachments/assets/0768e587-5dc1-4380-8093-88bbff047d61" />
 
 
 ## Deliverable 3
