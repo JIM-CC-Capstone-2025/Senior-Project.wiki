@@ -7,7 +7,7 @@
   - [Additional Supporting Pages](#additional-supporting-pages)
 - [SOC Development](#soc-development)
 - [Firewall Configurations](#firewall-configurations)
-- [`jump02-jim` Configuration](#jump02-jim-configuration)
+- [jump02-jim Configuration](#jump02-jim-configuration)
 - [Assignment Development & Penetration Testing](#assignment-development--penetration-testing)
 - [System Prepping](#system-prepping)
 - [VM Deployment](#vm-deployment)
