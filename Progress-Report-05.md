@@ -97,6 +97,6 @@ Additionally `fw-jim` has been adjusted, preventing outside web access to `web01
 ### Assignment Development
 ### System Prepping
 
-We disabled the users on our environment, minus SOC and vyos and created new users with passwords found in rockyou.txt in preperation for deployment to the Ethical Hacking 1 class.
+We disabled the users on our environment, minus SOC and vyos and created new users with passwords found in rockyou.txt in preparation for deployment to the Ethical Hacking 1 class. Generic user accounts were also created.
 
 ### VM Deployment
