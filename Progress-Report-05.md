@@ -131,3 +131,5 @@ We disabled the users on our environment, minus SOC and vyos and created new use
 
 ### VM Deployment
 After confirming working functionality and vulnerabilities, the VM environment was cloned into the ETHHACK-01 section within Proxmox, and students were deployed a new `kali-jim` VM for working within our environment. This required additional reconfiguration on various course gateways and firewalls. These were quality checked along with the various VMs.
+
+<img width="259" height="167" alt="image" src="https://github.com/user-attachments/assets/33a25e58-f8fe-4059-9ff0-d29883772eb4" />
