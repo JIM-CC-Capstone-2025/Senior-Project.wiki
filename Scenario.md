@@ -4,8 +4,6 @@ Extra Credit Lab - JIM Telecom
 
 JIM Telecom is requesting you test their systems - please complete the following deliverables.
 
-# Setup
-
 In order to reach the network, you have been given a box (`kali-jim-first-last`) by JIM Telecom to access their network. You will need to configure your own network interfaces by modifying your `/etc/network/interfaces` file. Please use a static IP between the range of `10.0.17.50` and `10.0.17.150`. There is no DHCP available at the current moment.
 
 What you should see:    
