@@ -4,6 +4,14 @@ Extra Credit Lab - JIM Telecom
 
 JIM Telecom is requesting you test their systems - please complete the following deliverables.
 
+# Setup
+
+In order to reach the network, you have been given a box (`kali-jim-first-last`) by JIM Telecom to access their network. You will need to configure your own network interfaces by modifying your `/etc/network/interfaces` file. Please use a static IP between the range of `10.0.17.50` and `10.0.17.150`. There is no DHCP available at the current moment.
+
+What you should see:    
+<img width="1610" height="972" alt="image" src="https://github.com/user-attachments/assets/3b1b96a0-16f1-4ec1-bac5-e4f46b7b0552" />
+
+
 ## Deliverables
 ### Deliverable 1
 Provide commands and screenshots showing your findings of the target network. Include the following:
@@ -36,7 +44,7 @@ Provide details on how the organization could improve their security.
 
 Target IP is `10.0.17.200` with HTTP(S) and SSH ports open.
 
-[screenshot]
+<img width="780" height="373" alt="image" src="https://github.com/user-attachments/assets/db2ac2c1-9979-44de-8dcc-c53d9cdd4b7c" />
 
 OpenSSH has a vuln (CVE-2018-15473) and metasploit has a tool for it.
 
