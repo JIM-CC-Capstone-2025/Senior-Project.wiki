@@ -46,6 +46,10 @@ Target IP is `10.0.17.200` with HTTP(S) and SSH ports open.
 
 OpenSSH has a vuln (CVE-2018-15473) and metasploit has a tool for it.
 
+<img width="1365" height="448" alt="image" src="https://github.com/user-attachments/assets/cda0ba16-ee21-4765-990a-844890801882" />
+
+<img width="1668" height="1155" alt="image" src="https://github.com/user-attachments/assets/7271ebfb-73b9-40f3-99d8-b906b12984b7" />
+
 ## Deliverable 2
 > Find a foothold into the target and enumerate the internal network. Include the following:
 > - IP addresses
